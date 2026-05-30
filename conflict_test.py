@@ -1,2 +1,2 @@
-print("hello git!")
-print("hello conflict!")
+print("Hello Git!")
+print("HELLO CONFLICT!")
