@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="8588dcc6-5220-4c55-a004-f1fa125ec2c7" name="Changes" comment="Added conflict test file">
-      <change beforePath="$PROJECT_DIR$/conflict_test.py" beforeDir="false" afterPath="$PROJECT_DIR$/conflict_test.py" afterDir="false" />
-    </list>
+    <list default="true" id="8588dcc6-5220-4c55-a004-f1fa125ec2c7" name="Changes" comment="Added conflict test file" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -24,18 +22,18 @@
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "madarafl1w"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;madarafl1w&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/madarafl1w/PythonProject1.git",
-    "accountId": "d7ab3c2f-3b62-4d28-a485-03ce882a1176"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/madarafl1w/PythonProject1.git&quot;,
+    &quot;accountId&quot;: &quot;d7ab3c2f-3b62-4d28-a485-03ce882a1176&quot;
   }
-}]]></component>
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5
 }</component>
@@ -49,7 +47,7 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "lowercase"
+    "git-widget-placeholder": "master"
   }
 }]]></component>
   <component name="SharedIndexes">
